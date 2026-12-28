@@ -1,39 +1,25 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Elgeza/Website_Elgeza/main/public/favicon.svg" alt="Logo de Elgeza" width="130">
+<img src="./assets/banner.svg" alt="Elgeza: motores eléctricos, generadores, transformadores y bombas de agua en Trujillo, Perú" width="100%">
 
-# Elgeza
+<br><br>
 
-**Soluciones electromecánicas en Trujillo, Perú**
+<a href="https://wa.me/51998006273?text=Hola%20Elgeza%2C%20quiero%20pedir%20una%20cotizaci%C3%B3n"><img src="./assets/boton-whatsapp.svg" alt="Cotizar por WhatsApp" width="49%"></a>
+<a href="mailto:elgeza_eirl@hotmail.com"><img src="./assets/boton-correo.svg" alt="Enviar un correo" width="49%"></a>
 
-Venta, reparación y rebobinado de motores eléctricos, generadores, transformadores y bombas de agua.
+<br><br>
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Cotizar-8E1656?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/51998006273?text=Hola%20Elgeza%2C%20quiero%20pedir%20una%20cotizaci%C3%B3n)
-[![Correo](https://img.shields.io/badge/Correo-Escribir-C9A227?style=for-the-badge)](mailto:elgeza_eirl@hotmail.com)
+<img src="./assets/motores.svg" alt="Motores eléctricos" width="49%">
+<img src="./assets/generadores.svg" alt="Generadores" width="49%">
+<img src="./assets/transformadores.svg" alt="Transformadores" width="49%">
+<img src="./assets/bombas.svg" alt="Bombas de agua" width="49%">
 
-</div>
+<br><br>
 
----
-
-### ⚡ Qué hacemos
-
-| Servicio | Equipos |
-| :--- | :--- |
-| 🔧 Reparación | Motores eléctricos |
-| 🧵 Rebobinado | Generadores |
-| 🛠️ Mantenimiento | Transformadores |
-| 📦 Venta | Bombas de agua |
-
+Venta, reparación, rebobinado y mantenimiento.<br>
 Trabajamos con marcas como **Siemens**, **WEG** y **Delcrosa**.
 
-### 📍 Dónde estamos
+**Av. César Vallejo 858, Urb. Palermo, Trujillo**<br>
+998 006 273
 
-Av. César Vallejo 858, Urb. Palermo, Trujillo, Perú
-
-📞 998 006 273
-
----
-
-<div align="center">
-<sub>🚧 Estamos construyendo nuestro sitio web.</sub>
 </div>
